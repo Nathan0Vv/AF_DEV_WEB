@@ -1,0 +1,18 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.alerta-erro {
+  color: red;
+  border: 1px solid red;
+  padding: 8px;
+  margin-bottom: 12px;
+}
+
+.grid-principal {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 16px;
+}
